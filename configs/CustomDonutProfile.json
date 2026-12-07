@@ -1,0 +1,1275 @@
+{
+  "modules": {
+    "TriggerBot": {
+      "enabled": false,
+      "strict": true,
+      "key": "key.keyboard.unknown",
+      "delayMinMs": 80,
+      "delayMaxMs": 80,
+      "reaction": 80,
+      "adaptToReach": true
+    },
+    "Reach": {
+      "enabled": false,
+      "strict": true,
+      "key": "key.keyboard.unknown",
+      "extraBlocks": 1,
+      "chancePercentage": 75.0
+    },
+    "Aimbot": {
+      "enabled": false,
+      "strict": true,
+      "key": "key.keyboard.unknown",
+      "horizontalSpeed": 20,
+      "verticalSpeed": 15,
+      "extraRange": 0,
+      "stickMode": true,
+      "mode": "SMOOTH",
+      "targets": [
+        "PLAYERS"
+      ],
+      "aimPart": "TORSO",
+      "throughWalls": false
+    },
+    "Backtrack": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "targetPlayers": true,
+      "targetMobs": false,
+      "ghostEsp": false,
+      "minWindowMs": 25,
+      "maxWindowMs": 75
+    },
+    "Criticals": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Regen": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AttributeSwap": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "delayMinMs": 0,
+      "delayMaxMs": 0,
+      "targetSlot": 0,
+      "breachSwapWithSpear": true
+    },
+    "AutoTotem": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "delayMinMs": 0,
+      "delayMaxMs": 50
+    },
+    "InstaKill": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Fall Damage Estimate": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "featherFalling": 4
+    },
+    "AutoMace": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "pauseWhileEating": true,
+      "pauseWhileShielding": true,
+      "checkFalling": true,
+      "targetPlayers": true,
+      "targetMobs": false,
+      "swapBackOnHit": true,
+      "retrySlam": true,
+      "requireFullCharge": false,
+      "minFallDistance": 2.0,
+      "densityThreshold": 3.0,
+      "retryDelayMs": 250.0
+    },
+    "AutoStunSlam": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "pauseWhileEating": true,
+      "pauseWhileShielding": true,
+      "fastMaceSwap": true,
+      "stunDelayMs": 50.0,
+      "densityThreshold": 3.0
+    },
+    "AutoSpearMaceDTap": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "pauseWhileEating": true,
+      "pauseWhileShielding": true,
+      "targetPlayers": true,
+      "targetMobs": false
+    },
+    "Fly": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.g"
+    },
+    "JumpReset": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "minDelayMs": 0.0,
+      "maxDelayMs": 5.0
+    },
+    "Crystal Optimizer": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.9",
+      "ghostCrystalFix": true,
+      "hideKeptCrystals": true,
+      "attackThroughKeptCrystals": true,
+      "placeThroughKeptCrystals": true
+    },
+    "AnchorAura": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "mode": "MACRO",
+      "macroDelayMs": 0,
+      "auraDelayMinMs": 0,
+      "auraDelayMaxMs": 0
+    },
+    "Velocity": {
+      "enabled": false,
+      "strict": true,
+      "key": "key.keyboard.unknown",
+      "horizontal": 0.8,
+      "vertical": 0.9
+    },
+    "NoJumpDelay": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "FastPlace": {
+      "enabled": false,
+      "strict": true,
+      "key": "key.keyboard.unknown",
+      "delayMinMs": 50,
+      "delayMaxMs": 100,
+      "delay": 1
+    },
+    "FastBreak": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "pickaxe": "NETHERITE",
+      "efficiency": 5
+    },
+    "AutoTool": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoArmor": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "enchantments": [
+        "PROTECTION",
+        "BLAST_PROTECTION",
+        "FEATHER_FALLING",
+        "UNBREAKING",
+        "MENDING"
+      ]
+    },
+    "Durability Timer": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Inventory Sorter": {
+      "enabled": false,
+      "strict": true,
+      "key": "key.keyboard.unknown",
+      "speed": 100,
+      "assignments": [
+        {
+          "slot": 0,
+          "item": "minecraft:netherite_axe"
+        },
+        {
+          "slot": 5,
+          "item": "minecraft:wind_charge"
+        },
+        {
+          "slot": 1,
+          "item": "minecraft:netherite_sword"
+        }
+      ]
+    },
+    "Nametags": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Player ESP": {
+      "enabled": true,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "thickness": 40.0,
+      "opacity": 100.0
+    },
+    "Freecam": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.f4",
+      "speed": 200
+    },
+    "ClickGUI": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.right.shift"
+    },
+    "Theme": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "BlockOverlay": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "FPSBoost": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "quality": 5
+    },
+    "Item Render Cache": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "hotbarInterval": 1,
+      "inventoryInterval": 1
+    },
+    "MotionBlur": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "strength": 1.0
+    },
+    "CosmicTexturePack": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Fullbright": {
+      "enabled": true,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "HUD Overlay": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "elements": {
+        "FPS": {
+          "enabled": true,
+          "x": 8,
+          "y": 8
+        },
+        "COORDINATES": {
+          "enabled": true,
+          "x": 8,
+          "y": 20
+        },
+        "PING": {
+          "enabled": false,
+          "x": 8,
+          "y": 32
+        },
+        "ARMOR": {
+          "enabled": false,
+          "x": 8,
+          "y": 44
+        },
+        "EFFECTS": {
+          "enabled": false,
+          "x": 8,
+          "y": 56
+        },
+        "DONUT_REGION": {
+          "enabled": true,
+          "x": 366,
+          "y": 4
+        },
+        "WAYPOINT_COMPASS": {
+          "enabled": true,
+          "x": 8,
+          "y": 80
+        },
+        "MACE_DAMAGE": {
+          "enabled": true,
+          "x": 8,
+          "y": 92
+        },
+        "DENSITY": {
+          "enabled": true,
+          "x": 8,
+          "y": 104
+        },
+        "KEYS": {
+          "enabled": true,
+          "x": 8,
+          "y": 116
+        }
+      }
+    },
+    "HUD / ArrayList": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Keystrokes": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "keySize": 22,
+      "colorMode": 0,
+      "gradient": false,
+      "showMouseButtons": true
+    },
+    "DonutBaseFinder": {
+      "enabled": true,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "scanContainers": true,
+      "containerCount": 7,
+      "scanBlocks": true,
+      "blockCount": 15,
+      "playSound": true
+    },
+    "Amethyst + Geode Finder": {
+      "enabled": true,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AncientDebrisFinder": {
+      "enabled": true,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "tracer": true
+    },
+    "DonutWaypoints": {
+      "enabled": true,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "waypoints": []
+    },
+    "Donut Region": {
+      "enabled": true,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Waypoint Compass": {
+      "enabled": true,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "DonutBlockESP": {
+      "enabled": true,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "StaffDetector": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "autoDisconnect": false,
+      "vanishCheck": true,
+      "tabScan": true,
+      "completionProbe": true,
+      "autoLearn": true,
+      "completionRequiredSamples": 2,
+      "alertCooldownMs": 30000,
+      "recentSpectatorMs": 30000,
+      "staffRoster": [],
+      "staffRosterUuids": []
+    },
+    "PacketDupeHelper": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Better Pie Chart": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "betterPieChartScanRadius": 0,
+      "betterPieChartScanBudget": 32,
+      "betterPieChartTrack0": true,
+      "betterPieChartTrack1": true,
+      "betterPieChartTrack2": true,
+      "betterPieChartTrack3": true,
+      "betterPieChartTrack4": true,
+      "betterPieChartTrack5": true
+    },
+    "SusChunkFinder": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Light Debug": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "lightRadius": 8,
+      "lightDisabledBlocks": []
+    },
+    "Sound Debug": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "donutSoundSettings": {
+        "enabled": false,
+        "favorite": false,
+        "settingsVersion": 1,
+        "preset": "Balanced activity",
+        "range": 128.0,
+        "minRange": 0.0,
+        "minHeight": -2048.0,
+        "maxHeight": 2048.0,
+        "horizontalOnly": false,
+        "playersOnly": false,
+        "includeClientDerived": false,
+        "suppressSelf": true,
+        "suppressProbableSelf": true,
+        "ignoreNonPlayers": true,
+        "selfWindowSeconds": 1.0,
+        "evidenceSeconds": 10.0,
+        "cooldownSeconds": 5.0,
+        "warmupSeconds": 2.0,
+        "groupingHorizontal": 4.0,
+        "groupingVertical": 8.0,
+        "warningThreshold": 50,
+        "criticalThreshold": 85,
+        "dedupeMillis": 150,
+        "historyLimit": 500,
+        "maxIncidents": 512,
+        "maxObservations": 4096,
+        "categories": {
+          "containers": true,
+          "workstations": true,
+          "building": true,
+          "switches": true,
+          "machinery": true,
+          "music": true,
+          "movement": true,
+          "combat": true,
+          "transport": true,
+          "explosions": true,
+          "farming": true,
+          "sculk": true,
+          "natural": false,
+          "custom": false
+        },
+        "trustedUuids": [],
+        "rules": [],
+        "zones": [],
+        "profiles": {},
+        "autoLoadProfiles": true,
+        "popup": true,
+        "chime": true,
+        "chat": false,
+        "worldMarkers": false,
+        "showInMenus": false,
+        "audioWhenHidden": false,
+        "showWhenHudHidden": false,
+        "respectHud": true,
+        "priorityFirst": true,
+        "compact": false,
+        "animation": true,
+        "shadow": true,
+        "showActor": true,
+        "showCoordinates": false,
+        "showDirection": true,
+        "showDistance": true,
+        "showHeight": true,
+        "showCount": true,
+        "showReason": true,
+        "showAge": true,
+        "hideNames": false,
+        "hideCoordinates": false,
+        "pinCritical": false,
+        "material": "Glass",
+        "sound": "minecraft:block.note_block.pling",
+        "criticalSound": "minecraft:block.note_block.bell",
+        "titleTemplate": "{event}",
+        "detailTemplate": "{actor}",
+        "x": 0.5,
+        "y": 0.06,
+        "scale": 1.0,
+        "opacity": 0.94,
+        "textOpacity": 1.0,
+        "borderOpacity": 0.8,
+        "fontScale": 1.0,
+        "durationSeconds": 6.0,
+        "markerSeconds": 30.0,
+        "volume": 0.35,
+        "pitch": 1.0,
+        "repeatCount": 1,
+        "fadeInMillis": 180,
+        "fadeOutMillis": 180,
+        "slidePixels": 16,
+        "repeatIntervalSeconds": 0.5,
+        "width": 320,
+        "padding": 10,
+        "radius": 8,
+        "borderThickness": 1,
+        "maxCards": 3,
+        "topColor": 2698299,
+        "bottomColor": 1514017,
+        "textColor": 15922424,
+        "borderColor": 5858168,
+        "warningColor": 16762475,
+        "criticalColor": 16740475
+      },
+      "soundDebugRange": 128
+    },
+    "Search": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "searchBlocks": [
+        "minecraft:diamond_ore"
+      ]
+    },
+    "Auto Build": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "autoBuildRotation": 0,
+      "autoBuildMultiplayerEnabled": false,
+      "autoBuildOriginX": 0,
+      "autoBuildOriginY": 0,
+      "autoBuildOriginZ": 0,
+      "autoBuildOriginInitialized": false
+    },
+    "AutoClutch": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "delayMinMs": 50,
+      "delayMaxMs": 50
+    },
+    "AutoClicker": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "delayMinMs": 83,
+      "delayMaxMs": 83,
+      "cps": 12.048192771084338
+    },
+    "CPS Buffer": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "leftClickPercent": 0.0,
+      "rightClickPercent": 0.0
+    },
+    "CPS Display": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "LegitScaffold": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.caps.lock",
+      "delayMinMs": 65,
+      "delayMaxMs": 135
+    },
+    "Auto Pot Drop": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "delayMinMs": 50,
+      "delayMaxMs": 50
+    },
+    "AutoBuff": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "delayMinMs": 200,
+      "delayMaxMs": 200
+    },
+    "Screenshot": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.f8",
+      "showNotifications": true,
+      "openFolderAfterCapture": false,
+      "resolution": "FULL_HD",
+      "effect": "NONE"
+    },
+    "Name Hider": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Hotbar Privacy": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Progress Timers": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "timerDurations": [
+        3600,
+        3600,
+        3600
+      ],
+      "timerRemainingMillis": [
+        3600000,
+        3600000,
+        3600000
+      ]
+    },
+    "Clip": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.f9",
+      "durationSeconds": 60,
+      "resolution": "P480"
+    },
+    "AutoCart": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "delayMinMs": 0,
+      "delayMaxMs": 100,
+      "legit": false
+    },
+    "AutoWTap": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "SafeWalk": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoEat": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoRespawn": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoMine": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoGapple": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoWindCharge": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoMaceWindCharge": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "DensityTracker": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoShieldBreak": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoWeapon": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ParkourAssist": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "VehicleSpeed": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoFish": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AirPlace": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ChestStealer": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoMessage": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "message": "Hello!",
+      "intervalSeconds": 60.0
+    },
+    "AutoBridge": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoCrystal": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.g",
+      "placeDelay": 2.0,
+      "breakDelay": 2.0,
+      "targetRange": 16.0,
+      "breakRange": 6.0
+    },
+    "AutoReconnect": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "delayMinMs": 3000,
+      "delayMaxMs": 3000
+    },
+    "AutoCartRefill": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Zoom": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.c",
+      "fovMultiplier": 0.5
+    },
+    "Timer": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "speed": 1.0
+    },
+    "Disabler": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "delayMs": 100.0
+    },
+    "TotemTracker": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "CooldownTracker": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "TargetHUD": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoShield": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoRod": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "BowAimbot": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "PearlCatch": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.r",
+      "delayMs": 50,
+      "stickToLook": false
+    },
+    "Hitbox": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoGG": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Blink": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "NoHurtCam": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "CrystalESP": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ItemESP": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "HoleESP": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Step": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Jesus": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Spider": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "FastLadder": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoMLG": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ElytraAssist": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ChinaHat": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "chinaHatRainbow": false,
+      "chinaHatRgb0": 255.0,
+      "chinaHatRgb1": 80.0,
+      "chinaHatRgb2": 80.0
+    },
+    "JumpCircles": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "jumpCirclesRadius": 3.0,
+      "jumpCirclesDuration": 900.0
+    },
+    "PlayerTrail": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "playerTrailDuration": 3.0,
+      "playerTrailWidth": 0.08
+    },
+    "Speed": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "DeathWaypoint": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AntiAFK": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Nuker": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ServerStats": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ChatMacros": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "command": "spawn"
+    },
+    "SelfDestruct": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Killaura": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.l"
+    },
+    "Sprint": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "NoSlow": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "FastBow": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoBlock": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "LongJump": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AirJump": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "InventoryMove": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Strafe": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "InvManager": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ItemScroller": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "LootNotifier": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ToolPreserver": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "HotbarManager": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Chams": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "HandChams": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Trajectories": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "FreeLook": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Ambience": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "BedPlacer": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "BridgeAssist": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "GenAlert": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "EnemyBaseAlert": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "VeinMiner": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "TunnelBuilder": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoSell": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "StripMiner": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoSplash": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "PotionRefill": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ThrowAssist": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "LingeringAim": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "DrinkTracker": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoMaceSwap": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "DensityTimer": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "FallBoost": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "MaceReach": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "WindChargeHelper": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoDoubleHand": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "CrystalPvp": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoPotRefill": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AutoRail": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "TrackBuilder": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "MinecartFly": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "StationAlert": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ConfigCloud": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ServerInfo": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "TPSDisplay": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "PingDisplay": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "DebugOverlay": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Capes": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown",
+      "cape": "chaosghost:cape"
+    },
+    "Wings": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "AuraParticles": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "DeathEffect": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ChatBubble": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "UHCClutch": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "GappleWeave": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "RodAssist": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "CartClutch": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "KnockbackTimer": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "KitSwitcher": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "SpawnGuard": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "Killstreak": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    },
+    "ComboMeter": {
+      "enabled": false,
+      "strict": false,
+      "key": "key.keyboard.unknown"
+    }
+  },
+  "cape": "chaosghost:cape",
+  "theme": 0,
+  "guiScale": 0.9,
+  "clickGuiOffsetX": 0.0,
+  "clickGuiOffsetY": 0.0
+}
